@@ -17,3 +17,7 @@ Expected first data package after the collaborator meeting:
 - Class names or class IDs.
 - One correct overlay example.
 - Dataset split information if available.
+
+## Pre-Data Usage
+
+See [docs/pre-data-framework-usage.md](docs/pre-data-framework-usage.md) for conversion, overlay, and DETR config smoke-check commands.

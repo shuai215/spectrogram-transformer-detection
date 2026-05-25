@@ -1,5 +1,8 @@
 import argparse
 from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from nvh_detr.annotations.convert import convert_yolo_dataset_to_coco
 

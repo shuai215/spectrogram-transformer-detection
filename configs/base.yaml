@@ -1,0 +1,28 @@
+project:
+  name: nvh-detr-spectrogram
+  seed: 42
+
+data:
+  image_dir: data/raw/images
+  label_dir: data/raw/labels
+  class_names:
+    - abnormal_region
+  output_coco: data/processed/annotations.json
+  overlay_dir: outputs/overlays
+
+annotation:
+  source_format: yolo
+  target_format: coco
+  box_definition: local_time_frequency_abnormal_region
+  include_negative_images: true
+
+model:
+  family: detr
+  pretrained_name: facebook/detr-resnet-50
+  num_queries: 100
+
+training:
+  enabled: false
+  batch_size: 2
+  learning_rate: 0.0001
+  max_epochs: 1
